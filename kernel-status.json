@@ -70,6 +70,11 @@
       "sha": "281e8908bd2dd492654c9c49bb6c5e00805a71cf",
       "repo": "https://git.launchpad.net/~ubuntu-kernel/ubuntu/+source/linux/+git/jammy"
     },
+    "ubuntu/noble/Ubuntu-6.8.0-57.59": {
+      "ref": "Ubuntu-6.8.0-57.59",
+      "sha": "dce1781c843d8c2bcada4867896a8a9188ac3415",
+      "repo": "https://git.launchpad.net/~ubuntu-kernel/ubuntu/+source/linux/+git/noble"
+    },
     "ubuntu/oracular/Ubuntu-6.8.0-24.24": {
       "ref": "Ubuntu-6.8.0-24.24",
       "sha": "f4d5b6e79297787f23025e72bbbd572f8e270f84",
@@ -99,9 +104,9 @@
   },
   "eol_report": {
     "7.3": {
-      "version": "7.3.6",
+      "version": "7.3.7",
       "iseol": false,
-      "date": "2026-11-23",
+      "date": "2026-11-30",
       "moniker": "stable"
     },
     "7.2": {
@@ -111,15 +116,15 @@
       "moniker": "stable"
     },
     "6.18": {
-      "version": "6.18.65",
+      "version": "6.18.66",
       "iseol": false,
-      "date": "2026-11-23",
+      "date": "2026-11-30",
       "moniker": "longterm"
     },
     "6.12": {
-      "version": "6.12.119",
+      "version": "6.12.120",
       "iseol": false,
-      "date": "2026-11-23",
+      "date": "2026-11-30",
       "moniker": "longterm"
     },
     "6.6": {
@@ -147,5 +152,5 @@
       "moniker": "longterm"
     }
   },
-  "last_sync": "2026-11-29T14:51:20.252123+00:00"
+  "last_sync": "2026-11-30T17:55:17.784421+00:00"
 }
