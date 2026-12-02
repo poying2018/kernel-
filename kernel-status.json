@@ -109,12 +109,6 @@
       "date": "2026-11-30",
       "moniker": "stable"
     },
-    "7.2": {
-      "version": "7.2.15",
-      "iseol": true,
-      "date": "2026-11-01",
-      "moniker": "stable"
-    },
     "6.18": {
       "version": "6.18.66",
       "iseol": false,
@@ -140,17 +134,17 @@
       "moniker": "longterm"
     },
     "5.15": {
-      "version": "5.15.226",
-      "iseol": false,
-      "date": "2026-11-23",
+      "version": "5.15.227",
+      "iseol": true,
+      "date": "2026-12-01",
       "moniker": "longterm"
     },
     "5.10": {
-      "version": "5.10.275",
-      "iseol": false,
-      "date": "2026-11-23",
+      "version": "5.10.276",
+      "iseol": true,
+      "date": "2026-12-01",
       "moniker": "longterm"
     }
   },
-  "last_sync": "2026-11-30T17:55:17.784421+00:00"
+  "last_sync": "2026-12-02T00:48:36.533687+00:00"
 }
