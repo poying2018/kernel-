@@ -104,33 +104,33 @@
   },
   "eol_report": {
     "7.3": {
-      "version": "7.3.8",
+      "version": "7.3.9",
       "iseol": false,
-      "date": "2026-12-06",
+      "date": "2026-12-14",
       "moniker": "stable"
     },
     "6.18": {
-      "version": "6.18.67",
+      "version": "6.18.68",
       "iseol": false,
-      "date": "2026-12-06",
+      "date": "2026-12-14",
       "moniker": "longterm"
     },
     "6.12": {
-      "version": "6.12.121",
+      "version": "6.12.122",
       "iseol": false,
-      "date": "2026-12-06",
+      "date": "2026-12-14",
       "moniker": "longterm"
     },
     "6.6": {
-      "version": "6.6.164",
+      "version": "6.6.165",
       "iseol": false,
-      "date": "2026-12-06",
+      "date": "2026-12-14",
       "moniker": "longterm"
     },
     "6.1": {
-      "version": "6.1.194",
+      "version": "6.1.195",
       "iseol": false,
-      "date": "2026-12-06",
+      "date": "2026-12-14",
       "moniker": "longterm"
     },
     "5.15": {
@@ -146,5 +146,5 @@
       "moniker": "longterm"
     }
   },
-  "last_sync": "2026-12-13T20:40:20.017288+00:00"
+  "last_sync": "2026-12-14T23:59:52.737507+00:00"
 }
