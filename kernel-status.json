@@ -104,15 +104,15 @@
   },
   "eol_report": {
     "7.3": {
-      "version": "7.3.10",
+      "version": "7.3.11",
       "iseol": false,
-      "date": "2026-12-19",
+      "date": "2026-12-23",
       "moniker": "stable"
     },
     "6.18": {
-      "version": "6.18.70",
+      "version": "6.18.71",
       "iseol": false,
-      "date": "2026-12-20",
+      "date": "2026-12-23",
       "moniker": "longterm"
     },
     "6.12": {
@@ -146,5 +146,5 @@
       "moniker": "longterm"
     }
   },
-  "last_sync": "2026-12-22T13:14:43.434809+00:00"
+  "last_sync": "2026-12-23T12:55:44.082589+00:00"
 }
